@@ -23,12 +23,14 @@ An IT Systems Engineer and Full-Stack Developer from Pasuruan, Indonesia. I buil
 
 | Project | Stack | What it does |
 | --- | --- | --- |
+| **Textile Ops Platform** 🔒 | Laravel, React, Inertia.js, PostgreSQL, Python | Multi-company operations platform for a textile manufacturer: validated Excel imports for production and shipments, per-company data isolation, RBAC, 2FA, audit logs, AI cost control, and daily WhatsApp/Telegram reports. Runs on an Ubuntu VPS with Nginx, queues, and schedulers |
+| **Masmedia ERP & MORA BOOKS** 🔒 | PHP, CodeIgniter, MySQL | Company-wide ERP and a purpose-built ERP for a new subsidiary: end-to-end procurement (Request Order → Purchase Order → Goods Receipt → stock) and an automated PPN/PPh tax module |
+| **Piutang PS** 🔒 | TypeScript, Cloudflare Workers, PostgreSQL, Python | Receivables aging monitor fed by Accurate exports: aging matrix, overdue-limit alerts, collection priorities, WhatsApp reminders, Excel export, and upload history |
+| **AtmosWatch** 🔒 | JavaScript, Leaflet, Python | Maritime weather dashboard for East Java waters built on BMKG Himawari IR satellite imagery: 10-minute frame animation, 6-hour loops, and cold-cloud indicators per sea sector |
 | [SoulMath](https://github.com/Yahya-nz/SoulMath-dev2) | Kotlin, Android | Math learning app for students with intellectual disabilities, tested in a 5-day usability study at SMKN 2 Malang. [Published study](https://garuda.kemdiktisaintek.go.id/documents/detail/4730916) |
-| [APBDes Sungai Pinang Nibung](https://github.com/Yahya-nz/Website-APBDes-Sungai-Pinang-Nibung) | Laravel, MySQL | Village budget monitoring dashboard with charts, monthly PDF/Excel reports, and citizen complaints |
-| [Laundry Ukhuwah](https://github.com/Yahya-nz/Website-Laundry-Laravel) | Laravel, MySQL | Laundry management with order tracking and automated WhatsApp updates |
-| [DLHK Tangerang](https://github.com/Yahya-nz/DLHK-Tangerang) | Kotlin, Jetpack Compose, Firebase | Field reports, equipment inventory, and maintenance records |
-| [SMA Kolese Loyola](https://github.com/Yahya-nz/Website-SMA-Kolese-Loyola) | HTML, CSS, JS, GSAP | School profile website with scroll animations, map, and dark mode |
 | [Oyen Jaga Dapur](https://github.com/Yahya-nz/Game-Oyen-Jaga-Dapur) | HTML, CSS, JS | Typing practice game starring Oyen the orange cat |
+
+<sub>🔒 Private company or client project. Case studies at [yahyans.my.id](https://yahyans.my.id/).</sub>
 
 ## 📊 My Statistics
 
